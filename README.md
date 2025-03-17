@@ -1,4 +1,4 @@
-# Hi there! 👋  
+# Hi! 👋  
 
 I'm a software engineer passionate about building efficient, scalable, and user-friendly applications. I specialize in full-stack web development and have experience working with modern technologies to deliver high-quality solutions.
 
