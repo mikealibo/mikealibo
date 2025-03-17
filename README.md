@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there! 👋  
 
-<!--
-**mikealibo/mikealibo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer passionate about building efficient, scalable, and user-friendly applications. I specialize in full-stack web development and have experience working with modern technologies to deliver high-quality solutions.
 
-Here are some ideas to get you started:
+## 🛠 **Tech Stack**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Frontend  
+- **Standard:** HTML, CSS, JavaScript  
+- **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation  
+- **Frontend Frameworks:** React, Angular, Vue  
+- **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo  
+
+### 🏗 **Backend & Databases**  
+- **MVC Frameworks:** Laravel, Ruby on Rails  
+- **Programming Languages:** PHP, Ruby, JavaScript  
+- **Databases / Caching:** PostgreSQL, MySQL, Redis  
+- **Background Job Processing:** Sidekiq  
+
+### 🛠 **DevOps & Tools**  
+- **Containerization & Orchestration:** Docker, Kubernetes  
+- **CI/CD & DevOps:** GitHub Actions  
+- **Testing Frameworks:** RSpec, Capybara  
+- **Operating System:** Ubuntu  
+
+## 📈 **GitHub Stats**  
+
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)  
+
+📫 **Let's Connect!**  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](your-linkedin-url)  
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/your-github-username)  
