@@ -4,22 +4,23 @@ I'm a software engineer passionate about building efficient, scalable, and user-
 
 ## 🛠 **Tech Stack**  
 
-### 🌐 Frontend  
-- **Standard:** HTML, CSS, JavaScript  
-- **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation  
+### 🌐 Frontend
+- **Standard:** HTML, CSS, JavaScript, TypeScript
+- **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation
 - **Frontend Frameworks:** React
-- **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo  
+- **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo
 
-### 🏗 **Backend & Databases**  
-- **MVC Frameworks:** Laravel, Ruby on Rails  
-- **Programming Languages:** PHP, Ruby, JavaScript  
-- **Databases / Caching:** PostgreSQL, MySQL, Redis  
-- **Background Job Processing:** Sidekiq  
+### 🏗 **Backend & Databases**
+- **MVC Frameworks:** Laravel, Ruby on Rails
+- **Runtime Environment:** Node.js
+- **Programming Languages:** PHP, Ruby, JavaScript
+- **Databases / Caching:** PostgreSQL, MySQL, Redis
+- **Background Job Processing:** Sidekiq
 
-### 🛠 **DevOps & Tools**  
-- **CI/CD & DevOps:** GitHub Actions  
-- **Testing Frameworks:** RSpec, Capybara  
-- **Operating System:** Ubuntu  
+### 🛠 **DevOps & Tools**
+- **CI/CD & DevOps:** GitHub Actions
+- **Testing Frameworks:** RSpec, Capybara
+- **Operating System:** Ubuntu
 
 <!---
 ## 📈 **GitHub Stats**  
