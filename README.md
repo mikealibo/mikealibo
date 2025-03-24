@@ -7,7 +7,7 @@ I'm a software engineer passionate about building efficient, scalable, and user-
 ### 🌐 Frontend  
 - **Standard:** HTML, CSS, JavaScript  
 - **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation  
-- **Frontend Frameworks:** React, Angular, Vue  
+- **Frontend Frameworks:** React
 - **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo  
 
 ### 🏗 **Backend & Databases**  
@@ -17,7 +17,6 @@ I'm a software engineer passionate about building efficient, scalable, and user-
 - **Background Job Processing:** Sidekiq  
 
 ### 🛠 **DevOps & Tools**  
-- **Containerization & Orchestration:** Docker, Kubernetes  
 - **CI/CD & DevOps:** GitHub Actions  
 - **Testing Frameworks:** RSpec, Capybara  
 - **Operating System:** Ubuntu  
@@ -26,6 +25,12 @@ I'm a software engineer passionate about building efficient, scalable, and user-
 ## 📈 **GitHub Stats**  
 
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)  
+
+front end
+Angular, Vue
+
+dev ops
+**Containerization & Orchestration:** Docker, Kubernetes
 --->
 📫 **Let's Connect!**  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mike-alibo-522422130)  
