@@ -5,10 +5,10 @@ I'm a software engineer passionate about building efficient, scalable, and user-
 ## 🛠 **Tech Stack**  
 
 ### 🌐 Frontend
-- **Standard:** HTML, CSS, JavaScript, TypeScript
+- **Standard:** HTML, CSS, JavaScript
 - **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation
 - **Frontend Frameworks:** React
-- **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo
+- **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo, ActionCable
 
 ### 🏗 **Backend & Databases**
 - **MVC Frameworks:** Laravel, Ruby on Rails
