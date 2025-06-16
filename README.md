@@ -7,18 +7,18 @@ I'm a software engineer passionate about building efficient, scalable, and user-
 ### 🌐 Frontend
 - **Standard:** HTML, CSS, JavaScript
 - **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation
-- **Frontend Frameworks:** ReactJS, VueJS
+- **Frontend Frameworks:** ReactJS, VueJS, AngularJS
 - **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo, ActionCable
 
 ### 🏗 **Backend & Databases**
-- **MVC Frameworks:** Laravel, Ruby on Rails
+- **MVC Frameworks:** Laravel, Ruby on Rails, NextJS
 - **Runtime Environment:** Node.js
 - **Programming Languages:** PHP, Ruby, JavaScript
 - **Databases / Caching:** PostgreSQL, MySQL, Redis
 - **Background Job Processing:** Sidekiq
 
 ### 🛠 **DevOps & Tools**
-- **CI/CD & DevOps:** GitHub Actions
+- **CI/CD & DevOps:** GitHub Actions, Docker
 - **Testing Frameworks:** RSpec, Capybara
 - **Operating System:** Ubuntu
 
