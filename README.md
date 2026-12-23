@@ -1,38 +1,26 @@
-# Hi! 👋  
+## Hi, I'm Mike Alibo
 
-I'm a software engineer passionate about building efficient, scalable, and user-friendly applications. I specialize in full-stack web development and have experience working with modern technologies to deliver high-quality solutions.
+I'm a software engineer from Bulacan, Philippines, with 10 years of experience. I founded [**SolutionSpace**](https://solutionspace.tech), where I build, connect and look after software for Philippine businesses.
 
-## 🛠 **Tech Stack**  
+### What I do
 
-### 🌐 Frontend
-- **Standard:** HTML, CSS, JavaScript
-- **CSS Frameworks:** Bootstrap, Tailwind CSS, Foundation
-- **Frontend Frameworks:** ReactJS, VueJS, AngularJS
-- **JavaScript Libraries:** Vanilla JS, StimulusJS, Turbo, ActionCable
+- **Custom web systems** for orders, payments, bookings and reports
+- **Maintenance and support**, including systems someone else built
+- **Integrations and automation** between the tools a business already uses
+- **Company websites** that work well on phones
 
-### 🏗 **Backend & Databases**
-- **MVC Frameworks:** Laravel, Ruby on Rails, NextJS
-- **Runtime Environment:** Node.js
-- **Programming Languages:** PHP, Ruby, JavaScript
-- **Databases / Caching:** PostgreSQL, MySQL, Redis
-- **Background Job Processing:** Sidekiq
+### Recent work
 
-### 🛠 **DevOps & Tools**
-- **CI/CD & DevOps:** GitHub Actions, Docker
-- **Testing Frameworks:** RSpec, Capybara
-- **Operating System:** Ubuntu
+[**A travel booking system, from inquiry to paid**](https://solutionspace.tech/work/travel-booking-system): an independent project that keeps bookings, quotes, payments and branches in one place. All the data shown is made up.
 
-<!---
-## 📈 **GitHub Stats**  
+### What I work with
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)  
+**Back end:** PHP, Laravel, Ruby on Rails, Node.js<br>
+**Front end:** JavaScript, React, Vue, Next.js, Tailwind CSS<br>
+**Data and tools:** PostgreSQL, MySQL, Redis, Docker, GitHub Actions
 
-front end
-Angular, Vue
+Most of my code is in private repositories, so my website is the best place to see my work.
 
-dev ops
-**Containerization & Orchestration:** Docker, Kubernetes
---->
-📫 **Let's Connect!**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mike-alibo-522422130)  
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/mikealibo)  
+### Get in touch
+
+[solutionspace.tech](https://solutionspace.tech) · [mike@solutionspace.tech](mailto:mike@solutionspace.tech) · [LinkedIn](https://www.linkedin.com/in/mike-a-522422130/)
