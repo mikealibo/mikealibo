@@ -1,6 +1,6 @@
 ## Hi, I'm Mike Alibo
 
-I'm a software engineer from Bulacan, Philippines, with 10 years of experience. I founded [**SolutionSpace**](https://solutionspace.tech), where I build, connect and look after software for Philippine businesses.
+I'm a software engineer from Bulacan, Philippines, with 8+ years of experience. I founded [**SolutionSpace**](https://solutionspace.tech), where I build, connect and look after software for Philippine businesses.
 
 ### What I do
 
